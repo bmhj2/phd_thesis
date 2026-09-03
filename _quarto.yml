@@ -2,6 +2,8 @@ project:
   type: book
   output-dir: _output
 
+brand: '../writing/_brand/_brand.yml'
+
 book:
   title: "Moral messages, ethical responses: punishment and self-governance among men serving life sentences for murder"
 
@@ -92,7 +94,7 @@ citation:
   url: https://www.repository.cam.ac.uk/handle/1810/369145
   doi: 10.17863/CAM.109063
 csl: "assets/cambridge-university-press-author-date-cambridge-a.csl"
-favicon: '/logo.png'
+favicon: '../writing/_brand/_favicon.png'
 funding:
   statement: "The author received funding for this research via an ESRC Knowledge Exchange PhD Studentship, ESRC reference 2405252, co-funded by Quakers in Britain."
 keywords:
@@ -132,6 +134,6 @@ tbl-cap-location: top
 format:
   html:
     theme:
-      light: [ flatly, _light.scss ]
-      dark: [ darkly, _dark.scss ]
+      light: [ flatly, brand, _light.scss ]
+      dark: [ darkly, brand, _dark.scss ]
     email-obfuscation: javascript
